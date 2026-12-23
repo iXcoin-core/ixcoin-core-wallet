@@ -36,7 +36,7 @@ The wallet shows the network fee before you send and adds no fee of its own to a
 
 Beyond holding IXC, the wallet swaps IXC with BTC and USDT through a partner inside the same app and shows USDT on TRC20. A mobile companion app pairs with the desktop wallet in watch-only mode. Import Private Key, the fee estimator and CSV export cover migration and bookkeeping. The explorer shortcut, status panel, About screen and Repair Database put chain checks in one window.
 
-## Main tasks and guides
+## Main tasks and guides.
 
 Every task below has a full guide with clear steps. Each guide explains one job from start to finish.
 
